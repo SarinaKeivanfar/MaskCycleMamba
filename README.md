@@ -38,16 +38,25 @@ MaskCycleMamba is an unpaired, mask-guided framework for shadow removal. The rem
 
 ### Subnetworks
 
-<table>
+<table width="100%">
   <tr>
-    <td align="center" valign="top"><b>Shadow-Removal Generator</b><br><img src="assets/removal_generator.png" alt="Shadow-removal generator" width="100%"></td>
+    <td align="center" valign="middle" width="65%" rowspan="2">
+      <b>Shadow-Removal Generator</b>
+      <br><br>
+      <img src="assets/removal_generator.png" alt="Shadow-removal generator" width="100%">
+    </td>
+    <td align="center" valign="middle" width="35%">
+      <b>Learned Skip Gate</b>
+      <br><br>
+      <img src="assets/learned_skip_gate.png" alt="Learned skip gate" width="65%">
+    </td>
   </tr>
-</table>
-
-<table>
   <tr>
-    <td align="center" valign="top"><b>Shadow-Synthesis Generator</b><br><img src="assets/synthesis_generator.png" alt="Shadow-synthesis generator" width="100%"></td>
-    <td align="center" valign="top"><b>Learned Skip Gate</b><br><img src="assets/learned_skip_gate.png" alt="Learned skip gate" width="100%"></td>
+    <td align="center" valign="middle" width="35%">
+      <b>Shadow-Synthesis Generator</b>
+      <br><br>
+      <img src="assets/synthesis_generator.png" alt="Shadow-synthesis generator" width="100%">
+    </td>
   </tr>
 </table>
 ---
