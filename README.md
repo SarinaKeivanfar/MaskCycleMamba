@@ -32,12 +32,6 @@ MaskCycleMamba is an unpaired, mask-guided framework for shadow removal. The rem
   <img src="assets/results_istd.png" alt="Quantitative comparison on ISTD" width="95%">
 </div>
 
-**SRD — Cross-dataset evaluation**
-
-<div align="center">
-  <img src="assets/results_srd.png" alt="Cross-dataset evaluation on SRD" width="95%">
-</div>
-
 ## Network Architecture
 
 <div align="center">
