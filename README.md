@@ -1,6 +1,6 @@
-# MaskCycleMamba
-
 <div align="center">
+
+# MaskCycleMamba
 
 ### Cycle-Consistent Unpaired Shadow Removal with a Pretrained Hybrid Mamba-Transformer Generator
 
