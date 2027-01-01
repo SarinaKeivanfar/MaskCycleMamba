@@ -72,8 +72,6 @@ MaskCycleMamba is an unpaired, mask-guided framework for shadow removal. The rem
 - `mamba-ssm`: `<MAMBA_SSM_VERSION>`
 - `causal-conv1d`: `<CAUSAL_CONV1D_VERSION>`
 
-Replace the version placeholders with the versions used in your environment.
-
 ### Setup
 
 ```bash
