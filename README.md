@@ -26,8 +26,6 @@ MaskCycleMamba is an unpaired, mask-guided framework for shadow removal. The rem
 
 ## Quantitative Results
 
-**ISTD — Main comparison**
-
 <div align="center">
   <img src="assets/results_istd.png" alt="Quantitative comparison on ISTD" width="95%">
 </div>
